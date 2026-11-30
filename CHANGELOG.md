@@ -1,5 +1,53 @@
 # Changelog
 
+## Tabler Icons 3.54.0
+
+Updated from [3.52.0 to 3.54.0](https://github.com/tabler/tabler-icons/compare/v3.52.0...v3.54.0), 6581 icons in total.
+
+### Added (36)
+
+<details>
+<summary>Show icons</summary>
+
+- `bed-pin` (`IconBedPin`)
+- `bike-pin` (`IconBikePin`)
+- `brain-ai` (`IconBrainAi`)
+- `brain-circuit` (`IconBrainCircuit`)
+- `briefcase-pin` (`IconBriefcasePin`)
+- `building-hospital-pin` (`IconBuildingHospitalPin`)
+- `building-store-pin` (`IconBuildingStorePin`)
+- `bus-pin` (`IconBusPin`)
+- `car-pin` (`IconCarPin`)
+- `chart-gantt` (`IconChartGantt`)
+- `coffee-pin` (`IconCoffeePin`)
+- `columns-balanced` (`IconColumnsBalanced`)
+- `columns-unbalanced` (`IconColumnsUnbalanced`)
+- `drawbar-trailer` (`IconDrawbarTrailer`)
+- `folder-arrow-right` (`IconFolderArrowRight`)
+- `gas-station-pin` (`IconGasStationPin`)
+- `home-pin` (`IconHomePin`)
+- `package-pin` (`IconPackagePin`)
+- `parking-filled` (`IconParkingFilled`)
+- `parking-pin` (`IconParkingPin`)
+- `phone-pin` (`IconPhonePin`)
+- `photo-compare` (`IconPhotoCompare`)
+- `photo-compare-filled` (`IconPhotoCompareFilled`)
+- `plane-pin` (`IconPlanePin`)
+- `school-pin` (`IconSchoolPin`)
+- `semi-trailer` (`IconSemiTrailer`)
+- `snowflake-sun` (`IconSnowflakeSun`)
+- `sort-ascending-off` (`IconSortAscendingOff`)
+- `sort-descending-off` (`IconSortDescendingOff`)
+- `sort-off` (`IconSortOff`)
+- `tent-pin` (`IconTentPin`)
+- `text-height` (`IconTextHeight`)
+- `text-width` (`IconTextWidth`)
+- `tools-kitchen-2-pin` (`IconToolsKitchen2Pin`)
+- `truck-delivery-pin` (`IconTruckDeliveryPin`)
+- `utility-trailer` (`IconUtilityTrailer`)
+
+</details>
+
 ## Tabler Icons 3.52.0
 
 Updated from [2.30.0 to 3.52.0](https://github.com/tabler/tabler-icons/compare/v2.30.0...v3.52.0), 6545 icons in total.
