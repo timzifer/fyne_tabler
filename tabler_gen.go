@@ -3,9 +3,9 @@
 package fyne_tabler
 
 // TablerVersion is the release of Tabler Icons embedded in this package.
-const TablerVersion = "3.52.0"
+const TablerVersion = "3.59.0"
 
-// Deprecated aliases of 85 renamed icons. Like upstream, each alias is kept
+// Deprecated aliases of 86 renamed icons. Like upstream, each alias is kept
 // until the next major release of Tabler Icons.
 var (
 	// Icon123 is the former name of IconNumber123.
@@ -284,6 +284,10 @@ var (
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "mood-suprised" to "mood-surprised", use IconMoodSurprised. The alias is removed with Tabler Icons 4.
 	IconMoodSuprised = IconMoodSurprised
+	// IconPencilRuler is the former name of IconTools.
+	//
+	// Deprecated: Tabler Icons 3.59.0 renamed "pencil-ruler" to "tools", use IconTools. The alias is removed with Tabler Icons 4.
+	IconPencilRuler = IconTools
 	// IconPhysotherapist is the former name of IconPhysiotherapist.
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "physotherapist" to "physiotherapist", use IconPhysiotherapist. The alias is removed with Tabler Icons 4.
@@ -421,6 +425,7 @@ var aliases = map[string]string{
 	"mood-confuzed":           "mood-confused",
 	"mood-confuzed-filled":    "mood-confused-filled",
 	"mood-suprised":           "mood-surprised",
+	"pencil-ruler":            "tools",
 	"physotherapist":          "physiotherapist",
 	"question-circle":         "help-circle",
 	"seeding":                 "seedling",
