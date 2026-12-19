@@ -1,8 +1,9 @@
 {
-  "version": "3.52.0",
+  "version": "3.60.0",
   "releases": [
     "2.30.0",
-    "3.52.0"
+    "3.52.0",
+    "3.60.0"
   ],
   "renames": {
     "arrow-top-circle": "arrow-up-circle",
@@ -422,6 +423,12 @@
       "name": "mood-suprised",
       "target": "mood-surprised",
       "since": "3.52.0",
+      "source": "upstream"
+    },
+    {
+      "name": "pencil-ruler",
+      "target": "tools",
+      "since": "3.60.0",
       "source": "upstream"
     },
     {
