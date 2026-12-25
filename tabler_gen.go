@@ -3,9 +3,9 @@
 package fyne_tabler
 
 // TablerVersion is the release of Tabler Icons embedded in this package.
-const TablerVersion = "3.52.0"
+const TablerVersion = "3.62.0"
 
-// Deprecated aliases of 85 renamed icons. Like upstream, each alias is kept
+// Deprecated aliases of 91 renamed icons. Like upstream, each alias is kept
 // until the next major release of Tabler Icons.
 var (
 	// Icon123 is the former name of IconNumber123.
@@ -52,6 +52,14 @@ var (
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "article-filled-filled" to "article-filled", use IconArticleFilled. The alias is removed with Tabler Icons 4.
 	IconArticleFilledFilled = IconArticleFilled
+	// IconBackspace is the former name of IconKeyboardBackspace.
+	//
+	// Deprecated: Tabler Icons 3.62.0 renamed "backspace" to "keyboard-backspace", use IconKeyboardBackspace. The alias is removed with Tabler Icons 4.
+	IconBackspace = IconKeyboardBackspace
+	// IconBackspaceFilled is the former name of IconKeyboardBackspaceFilled.
+	//
+	// Deprecated: Tabler Icons 3.62.0 renamed "backspace-filled" to "keyboard-backspace-filled", use IconKeyboardBackspaceFilled. The alias is removed with Tabler Icons 4.
+	IconBackspaceFilled = IconKeyboardBackspaceFilled
 	// IconBoxSeam is the former name of IconPackage.
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "box-seam" to "package", use IconPackage. The alias is removed with Tabler Icons 4.
@@ -192,6 +200,14 @@ var (
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "code-asterix" to "code-asterisk", use IconCodeAsterisk. The alias is removed with Tabler Icons 4.
 	IconCodeAsterix = IconCodeAsterisk
+	// IconCommand is the former name of IconKeyboardCommand.
+	//
+	// Deprecated: Tabler Icons 3.62.0 renamed "command" to "keyboard-command", use IconKeyboardCommand. The alias is removed with Tabler Icons 4.
+	IconCommand = IconKeyboardCommand
+	// IconCommandOff is the former name of IconKeyboardCommandOff.
+	//
+	// Deprecated: Tabler Icons 3.62.0 renamed "command-off" to "keyboard-command-off", use IconKeyboardCommandOff. The alias is removed with Tabler Icons 4.
+	IconCommandOff = IconKeyboardCommandOff
 	// IconCurrencyRubel is the former name of IconCurrencyRuble.
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "currency-rubel" to "currency-ruble", use IconCurrencyRuble. The alias is removed with Tabler Icons 4.
@@ -284,6 +300,14 @@ var (
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "mood-suprised" to "mood-surprised", use IconMoodSurprised. The alias is removed with Tabler Icons 4.
 	IconMoodSuprised = IconMoodSurprised
+	// IconOption is the former name of IconKeyboardOption.
+	//
+	// Deprecated: Tabler Icons 3.62.0 renamed "option" to "keyboard-option", use IconKeyboardOption. The alias is removed with Tabler Icons 4.
+	IconOption = IconKeyboardOption
+	// IconPencilRuler is the former name of IconTools.
+	//
+	// Deprecated: Tabler Icons 3.62.0 renamed "pencil-ruler" to "tools", use IconTools. The alias is removed with Tabler Icons 4.
+	IconPencilRuler = IconTools
 	// IconPhysotherapist is the former name of IconPhysiotherapist.
 	//
 	// Deprecated: Tabler Icons 3.52.0 renamed "physotherapist" to "physiotherapist", use IconPhysiotherapist. The alias is removed with Tabler Icons 4.
@@ -363,6 +387,8 @@ var aliases = map[string]string{
 	"align-justified":         "align-left-justified",
 	"arrow-top-circle":        "arrow-up-circle",
 	"article-filled-filled":   "article-filled",
+	"backspace":               "keyboard-backspace",
+	"backspace-filled":        "keyboard-backspace-filled",
 	"box-seam":                "package",
 	"brand-microsoft-teams":   "brand-teams",
 	"brand-tikto-filled":      "brand-tiktok-filled",
@@ -398,6 +424,8 @@ var aliases = map[string]string{
 	"circle-8-filled":         "circle-number-8-filled",
 	"circle-9-filled":         "circle-number-9-filled",
 	"code-asterix":            "code-asterisk",
+	"command":                 "keyboard-command",
+	"command-off":             "keyboard-command-off",
 	"currency-rubel":          "currency-ruble",
 	"discount-2":              "rosette-discount",
 	"discount-2-off":          "rosette-discount-off",
@@ -421,6 +449,8 @@ var aliases = map[string]string{
 	"mood-confuzed":           "mood-confused",
 	"mood-confuzed-filled":    "mood-confused-filled",
 	"mood-suprised":           "mood-surprised",
+	"option":                  "keyboard-option",
+	"pencil-ruler":            "tools",
 	"physotherapist":          "physiotherapist",
 	"question-circle":         "help-circle",
 	"seeding":                 "seedling",

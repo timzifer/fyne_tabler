@@ -1,8 +1,9 @@
 {
-  "version": "3.52.0",
+  "version": "3.62.0",
   "releases": [
     "2.30.0",
-    "3.52.0"
+    "3.52.0",
+    "3.62.0"
   ],
   "renames": {
     "arrow-top-circle": "arrow-up-circle",
@@ -75,6 +76,18 @@
       "target": "article-filled",
       "since": "3.52.0",
       "source": "shape"
+    },
+    {
+      "name": "backspace",
+      "target": "keyboard-backspace",
+      "since": "3.62.0",
+      "source": "upstream"
+    },
+    {
+      "name": "backspace-filled",
+      "target": "keyboard-backspace-filled",
+      "since": "3.62.0",
+      "source": "upstream"
     },
     {
       "name": "box-seam",
@@ -287,6 +300,18 @@
       "source": "upstream"
     },
     {
+      "name": "command",
+      "target": "keyboard-command",
+      "since": "3.62.0",
+      "source": "upstream"
+    },
+    {
+      "name": "command-off",
+      "target": "keyboard-command-off",
+      "since": "3.62.0",
+      "source": "upstream"
+    },
+    {
       "name": "currency-rubel",
       "target": "currency-ruble",
       "since": "3.52.0",
@@ -422,6 +447,18 @@
       "name": "mood-suprised",
       "target": "mood-surprised",
       "since": "3.52.0",
+      "source": "upstream"
+    },
+    {
+      "name": "option",
+      "target": "keyboard-option",
+      "since": "3.62.0",
+      "source": "upstream"
+    },
+    {
+      "name": "pencil-ruler",
+      "target": "tools",
+      "since": "3.62.0",
       "source": "upstream"
     },
     {
