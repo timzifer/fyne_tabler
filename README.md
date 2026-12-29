@@ -1,6 +1,10 @@
 # fyne_tabler
 
 [![CI](https://github.com/timzifer/fyne_tabler/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne_tabler/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne_tabler.svg)](https://pkg.go.dev/github.com/timzifer/fyne_tabler)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne_tabler?sort=semver)](https://github.com/timzifer/fyne_tabler/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne_tabler)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [Tabler Icons](https://tabler.io/icons) (v3.52.0) for [Fyne](https://fyne.io) apps, embedded into your
 binary and colorable at runtime. Requires Go 1.21+ and Fyne 2.3+.
