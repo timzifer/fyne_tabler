@@ -6,7 +6,7 @@
 [![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne_tabler)](go.mod)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[Tabler Icons](https://tabler.io/icons) (v3.52.0) for [Fyne](https://fyne.io) apps, embedded into your
+[Tabler Icons](https://tabler.io/icons) (v3.65.0) for [Fyne](https://fyne.io) apps, embedded into your
 binary and colorable at runtime. Requires Go 1.21+ and Fyne 2.3+.
 
 ## Install
